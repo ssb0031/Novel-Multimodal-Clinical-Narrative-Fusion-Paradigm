@@ -1,2 +1,22 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Jupyter Notebooks
+*.ipynb text eol=lf
+
+# Data files
+*.csv text eol=lf diff=csv
+*.txt text eol=lf
+
+# Images and binary files
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+
+# Python files
+*.py text eol=lf
+
+# Windows compatibility
+*.bat text eol=crlf
+*.cmd text eol=crlf
